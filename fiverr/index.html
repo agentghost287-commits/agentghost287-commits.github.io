@@ -1,0 +1,392 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A guide to choosing freelancers on Fiverr for design, video, websites, and business needs. Learn how to review packages, prepare a clear brief, and order with confidence.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Find the Right Freelancer on Fiverr">
+  <meta property="og:description" content="A practical guide for small businesses and creators: choose a service, review the package, send a clear brief, and start with a small project.">
+  <title>Find the Right Freelancer on Fiverr — A Guide by Abdul Ghofar</title>
+  <style>
+    :root{
+      --ink:#10231c; --muted:#5d6f68; --green:#00a86b; --green-dark:#007a4d;
+      --mint:#e9fbf3; --cream:#fff8ec; --orange:#ff7a1a; --line:#dce9e2;
+      --card:#ffffff; --shadow:0 24px 70px rgba(16,35,28,.12);
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0; color:var(--ink);
+      font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+      background:
+        radial-gradient(circle at 8% 0%,rgba(0,168,107,.18),transparent 30rem),
+        radial-gradient(circle at 92% 12%,rgba(255,122,26,.16),transparent 28rem),
+        linear-gradient(180deg,#f7fffb 0%,#fffdf8 48%,#f7fffb 100%);
+    }
+    a{color:inherit}
+    .wrap{width:min(1160px,calc(100% - 32px));margin:auto}
+    header{
+      position:sticky;top:0;z-index:10;backdrop-filter:blur(16px);
+      background:rgba(247,255,251,.84);border-bottom:1px solid rgba(220,233,226,.8)
+    }
+    .nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{display:flex;align-items:center;gap:12px;text-decoration:none;font-weight:950;letter-spacing:-.04em;font-size:1.18rem}
+    .brand-mark{
+      width:42px;height:42px;border-radius:14px;display:grid;place-items:center;color:white;
+      background:linear-gradient(135deg,var(--green),#006b46);box-shadow:0 12px 28px rgba(0,168,107,.28)
+    }
+    .brand small{display:block;color:var(--muted);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;margin-top:1px}
+    nav{display:flex;gap:24px;color:var(--muted);font-weight:750;font-size:.95rem}
+    nav a{text-decoration:none} nav a:hover{color:var(--ink)}
+    .nav-cta{
+      text-decoration:none;background:var(--ink);color:white;padding:12px 18px;border-radius:999px;font-weight:900;
+      box-shadow:0 12px 28px rgba(16,35,28,.18)
+    }
+    .hero{padding:76px 0 64px;display:grid;grid-template-columns:1.04fr .96fr;gap:54px;align-items:center}
+    .eyebrow{
+      display:inline-flex;align-items:center;gap:9px;padding:9px 13px;border:1px solid #bdebd7;
+      background:rgba(255,255,255,.78);border-radius:999px;font-weight:850;font-size:.88rem;color:var(--green-dark)
+    }
+    .dot{width:9px;height:9px;border-radius:50%;background:var(--green);box-shadow:0 0 0 6px rgba(0,168,107,.13)}
+    h1{font-size:clamp(3rem,7vw,5.9rem);line-height:.94;letter-spacing:-.068em;margin:24px 0}
+    h1 .accent{color:var(--green);position:relative;white-space:nowrap}
+    h1 .accent:after{
+      content:"";position:absolute;left:0;right:0;bottom:.03em;height:.16em;border-radius:999px;
+      background:rgba(255,122,26,.28);z-index:-1
+    }
+    .lead{font-size:1.18rem;line-height:1.78;color:var(--muted);max-width:650px;margin:0}
+    .actions{display:flex;flex-wrap:wrap;gap:13px;margin-top:32px}
+    .btn{
+      display:inline-flex;align-items:center;justify-content:center;gap:9px;text-decoration:none;
+      padding:16px 23px;border-radius:999px;font-weight:950;border:1px solid var(--ink);transition:.2s
+    }
+    .btn:hover{transform:translateY(-2px)}
+    .btn-primary{background:var(--green);border-color:var(--green);color:white;box-shadow:0 18px 38px rgba(0,168,107,.28)}
+    .btn-secondary{background:white;color:var(--ink)}
+    .trust-row{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:28px;color:var(--muted);font-size:.94rem;font-weight:750}
+    .trust-row span:before{content:"✓";color:var(--green);font-weight:950;margin-right:7px}
+    .hero-card{
+      position:relative;background:rgba(255,255,255,.88);border:1px solid rgba(220,233,226,.95);
+      border-radius:36px;padding:26px;box-shadow:var(--shadow);overflow:hidden
+    }
+    .hero-card:before{
+      content:"";position:absolute;inset:0 0 auto;height:8px;
+      background:linear-gradient(90deg,var(--green),#38d39f,var(--orange))
+    }
+    .mock-head{display:flex;justify-content:space-between;align-items:center;gap:16px;margin:8px 0 22px}
+    .mock-head b{font-size:1.05rem}.mock-head span{color:var(--muted);font-size:.9rem}
+    .search{
+      display:flex;align-items:center;gap:12px;background:#f3f8f5;border:1px solid var(--line);
+      border-radius:18px;padding:16px;color:#7a8b83;font-weight:750;margin-bottom:18px
+    }
+    .service-list{display:grid;gap:13px}
+    .service{
+      display:grid;grid-template-columns:52px 1fr auto;align-items:center;gap:15px;
+      border:1px solid var(--line);border-radius:22px;padding:15px;background:white
+    }
+    .service-icon{width:52px;height:52px;border-radius:17px;display:grid;place-items:center;font-size:1.45rem;background:var(--mint)}
+    .service:nth-child(2) .service-icon{background:#fff1e4}
+    .service:nth-child(3) .service-icon{background:#eaf2ff}
+    .service:nth-child(4) .service-icon{background:#f4eaff}
+    .service h3{margin:0 0 4px;font-size:1rem;letter-spacing:-.02em}
+    .service p{margin:0;color:var(--muted);font-size:.9rem;line-height:1.45}
+    .pill{padding:7px 10px;border-radius:999px;background:#f2f7f4;color:var(--green-dark);font-size:.78rem;font-weight:900;white-space:nowrap}
+    .brief{
+      margin-top:18px;border-radius:22px;padding:18px;color:white;
+      background:linear-gradient(135deg,#10231c,#174c39)
+    }
+    .brief small{color:#8ff0c4;font-weight:900;letter-spacing:.1em;text-transform:uppercase}
+    .brief p{margin:8px 0 0;line-height:1.65;color:#e5f4ec}
+    section{padding:64px 0}
+    .section-head{max-width:760px;margin-bottom:32px}
+    .kicker{color:var(--green-dark);font-weight:950;letter-spacing:.11em;text-transform:uppercase;font-size:.82rem}
+    h2{font-size:clamp(2.15rem,4.6vw,3.7rem);line-height:1.02;letter-spacing:-.055em;margin:12px 0 16px}
+    .section-head p{color:var(--muted);font-size:1.08rem;line-height:1.75;margin:0}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .card{
+      background:var(--card);border:1px solid var(--line);border-radius:28px;padding:26px;
+      box-shadow:0 14px 38px rgba(16,35,28,.06)
+    }
+    .card-icon{width:54px;height:54px;border-radius:18px;display:grid;place-items:center;font-size:1.5rem;background:var(--mint);margin-bottom:20px}
+    .card:nth-child(2) .card-icon{background:#fff1e4}.card:nth-child(3) .card-icon{background:#eaf2ff}
+    .card:nth-child(4) .card-icon{background:#f4eaff}.card:nth-child(5) .card-icon{background:#fff7d6}
+    .card:nth-child(6) .card-icon{background:#ffe9ef}
+    .card h3{font-size:1.28rem;letter-spacing:-.03em;margin:0 0 10px}
+    .card p{color:var(--muted);line-height:1.7;margin:0}
+    .card ul{padding-left:19px;color:var(--muted);line-height:1.75;margin:16px 0 0}
+    .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;counter-reset:step}
+    .step{background:#10231c;color:white;border-radius:28px;padding:26px;min-height:250px;position:relative;overflow:hidden}
+    .step:nth-child(2){background:#14533d}.step:nth-child(3){background:#0b6b4a}.step:nth-child(4){background:#087a50}
+    .step:before{
+      counter-increment:step;content:"0" counter(step);font-size:3.4rem;font-weight:950;letter-spacing:-.06em;
+      color:rgba(255,255,255,.16);position:absolute;right:20px;top:12px
+    }
+    .step h3{margin:54px 0 12px;font-size:1.3rem;letter-spacing:-.03em}
+    .step p{color:#dcefe5;line-height:1.7;margin:0}
+    .split{display:grid;grid-template-columns:.92fr 1.08fr;gap:34px;align-items:stretch}
+    .check-card{background:white;border:1px solid var(--line);border-radius:32px;padding:30px;box-shadow:0 16px 44px rgba(16,35,28,.07)}
+    .check-list{display:grid;gap:14px;margin-top:24px}
+    .check{display:flex;gap:13px;align-items:flex-start;color:var(--muted);line-height:1.65}
+    .check b{color:var(--ink)}
+    .check-mark{
+      flex:0 0 28px;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;
+      background:var(--mint);color:var(--green-dark);font-weight:950
+    }
+    .warning{background:#fff7e8;border:1px dashed #e6bd7a}
+    .warning .check-mark{background:#ffe9bd;color:#9a5a00}
+    .faq{display:grid;gap:14px}
+    details{background:white;border:1px solid var(--line);border-radius:22px;padding:21px 23px}
+    summary{cursor:pointer;font-weight:900;font-size:1.05rem;letter-spacing:-.02em}
+    details p{color:var(--muted);line-height:1.75;margin:14px 0 0}
+    .final{
+      position:relative;overflow:hidden;border-radius:38px;padding:clamp(32px,6vw,62px);color:white;
+      background:
+        radial-gradient(circle at 88% 12%,rgba(255,122,26,.48),transparent 20rem),
+        linear-gradient(135deg,#0d2a20,#007a4d)
+    }
+    .final h2{max-width:760px}
+    .final p{color:#dff3e9;line-height:1.78;font-size:1.08rem;max-width:700px}
+    .final .btn{background:white;color:var(--ink);border-color:white;margin-top:14px}
+    .disclosure{
+      margin-top:22px;background:rgba(255,255,255,.72);border:1px dashed #c9d8d0;border-radius:22px;
+      padding:19px 21px;color:var(--muted);line-height:1.7;font-size:.95rem
+    }
+    footer{padding:38px 0 52px;color:var(--muted);display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
+    footer a{font-weight:800;text-decoration:none}
+    @media(max-width:920px){
+      nav{display:none}.hero,.split{grid-template-columns:1fr}.grid{grid-template-columns:repeat(2,1fr)}
+      .steps{grid-template-columns:repeat(2,1fr)}.hero{padding-top:52px}
+    }
+    @media(max-width:620px){
+      .wrap{width:min(100% - 24px,1160px)}.nav{height:66px}.nav-cta{padding:10px 14px}
+      .brand small{display:none}.hero{padding:44px 0 48px;gap:34px}h1{font-size:3.25rem}
+      .grid,.steps{grid-template-columns:1fr}.service{grid-template-columns:48px 1fr}.pill{display:none}
+      section{padding:48px 0}.actions .btn{width:100%}.final{border-radius:30px}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="../" aria-label="Back to Abdul Ghofar homepage">
+        <span class="brand-mark">✓</span>
+        <span>Freelancer Guide<small>Practical help for beginners</small></span>
+      </a>
+      <nav aria-label="Page navigation">
+        <a href="#categories">Categories</a>
+        <a href="#cara-order">How to order</a>
+        <a href="#checklist">Checklist</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <!-- Replace the Fiverr button href with an official Fiverr Affiliates deep link once the affiliate account is active. Do not use a personal referral link on a public page. -->
+      <a class="nav-cta" href="https://www.fiverr.com/" target="_blank" rel="sponsored nofollow noopener">Open Fiverr ↗</a>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap hero">
+      <div>
+        <span class="eyebrow"><span class="dot"></span> For small businesses, creators, and business owners</span>
+        <h1>Need expert help? Find the <span class="accent">right</span> freelancer.</h1>
+        <p class="lead">Logos, posters, video editing, websites, and promotional materials can all be handled by specialist freelancers. The key is not choosing the cheapest option, but finding the portfolio, package, and communication style that best fit your needs.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="https://www.fiverr.com/" target="_blank" rel="sponsored nofollow noopener">Explore services on Fiverr →</a>
+          <a class="btn btn-secondary" href="#cara-order">Learn how to order</a>
+        </div>
+        <div class="trust-row" aria-label="Guide highlights">
+          <span>No exaggerated promises</span>
+          <span>Checklist before you pay</span>
+          <span>Made for first-time buyers</span>
+        </div>
+      </div>
+
+      <aside class="hero-card" aria-label="Examples of freelancer service categories">
+        <div class="mock-head">
+          <div><b>Start with your goal</b><br><span>Choose the category closest to the result you need.</span></div>
+          <span class="pill">Guide</span>
+        </div>
+        <div class="search">⌕&nbsp; Search: logo design, video editing, landing page…</div>
+        <div class="service-list">
+          <article class="service">
+            <div class="service-icon">🎨</div>
+            <div><h3>Design & Branding</h3><p>Logos, posters, menus, packaging, and social media content.</p></div>
+            <span class="pill">Visual</span>
+          </article>
+          <article class="service">
+            <div class="service-icon">🎬</div>
+            <div><h3>Video & Animation</h3><p>Reels and TikTok editing, product ads, intros, and motion graphics.</p></div>
+            <span class="pill">Content</span>
+          </article>
+          <article class="service">
+            <div class="service-icon">💻</div>
+            <div><h3>Website & Technology</h3><p>Landing pages, online stores, website fixes, and automation.</p></div>
+            <span class="pill">Digital</span>
+          </article>
+          <article class="service">
+            <div class="service-icon">✍️</div>
+            <div><h3>Writing & Marketing</h3><p>Captions, articles, product descriptions, and promotional copy.</p></div>
+            <span class="pill">Business</span>
+          </article>
+        </div>
+        <div class="brief">
+          <small>A clear brief</small>
+          <p>“I need an Instagram poster for a food promotion. The text and photos are ready. Final files: JPG and source file. Deadline: three days.”</p>
+        </div>
+      </aside>
+    </div>
+
+    <section id="categories">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="kicker">Choose by outcome</span>
+          <h2>One platform, many skills ready to help.</h2>
+          <p>Do not start with the service name alone. Define the final result you need, then look for freelancers whose portfolios actually demonstrate that kind of work.</p>
+        </div>
+        <div class="grid">
+          <article class="card">
+            <div class="card-icon">🎨</div>
+            <h3>Graphic Design</h3>
+            <p>For a polished, recognizable identity and promotional materials.</p>
+            <ul><li>Logos and brand identity</li><li>Posters, banners, and menus</li><li>Social media feed design</li></ul>
+          </article>
+          <article class="card">
+            <div class="card-icon">🎬</div>
+            <h3>Video & Animation</h3>
+            <p>For promotional content that needs sharp cuts, clear text, and an engaging rhythm.</p>
+            <ul><li>Short-form video editing</li><li>Product advertisements</li><li>Logo animation and intros</li></ul>
+          </article>
+          <article class="card">
+            <div class="card-icon">💻</div>
+            <h3>Website</h3>
+            <p>For offer pages, business profiles, catalogs, or online stores that are ready to share.</p>
+            <ul><li>Landing page</li><li>Business websites</li><li>Website redesigns and fixes</li></ul>
+          </article>
+          <article class="card">
+            <div class="card-icon">📣</div>
+            <h3>Digital Marketing</h3>
+            <p>To help potential customers discover and understand your product more easily.</p>
+            <ul><li>SEO and keyword research</li><li>Social media advertising</li><li>Content strategy</li></ul>
+          </article>
+          <article class="card">
+            <div class="card-icon">✍️</div>
+            <h3>Writing</h3>
+            <p>For persuasive words that never sound pushy or confusing.</p>
+            <ul><li>Product descriptions</li><li>Articles and blog posts</li><li>Promotional captions</li></ul>
+          </article>
+          <article class="card">
+            <div class="card-icon">🧩</div>
+            <h3>Business Support</h3>
+            <p>For time-consuming support work that still matters to daily operations.</p>
+            <ul><li>Presentations</li><li>Spreadsheets and data</li><li>Virtual assistance</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="cara-order">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="kicker">A safer way to order</span>
+          <h2>Four steps before you pay.</h2>
+          <p>Your first order should be small, with a result that is easy to evaluate. It helps you assess a freelancer’s quality, communication, and reliability.</p>
+        </div>
+        <div class="steps">
+          <article class="step">
+            <h3>Define the final result</h3>
+            <p>Write down the size, file format, quantity, style, deadline, and materials you have ready.</p>
+          </article>
+          <article class="step">
+            <h3>Compare candidates</h3>
+            <p>Save 3–5 options. Review their portfolios, ratings, package details, revisions, and delivery times.</p>
+          </article>
+          <article class="step">
+            <h3>Message before ordering</h3>
+            <p>Send a short brief and confirm that the package truly covers what you need.</p>
+          </article>
+          <article class="step">
+            <h3>Review before completion</h3>
+            <p>Download the files and check spelling, dimensions, colors, audio, and formats before completing the order.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="checklist">
+      <div class="wrap split">
+        <article class="check-card">
+          <span class="kicker">Buyer checklist</span>
+          <h2>What to check in every package.</h2>
+          <div class="check-list">
+            <div class="check"><span class="check-mark">✓</span><span><b>The portfolio fits</b> your style and business needs, not just looks impressive.</span></div>
+            <div class="check"><span class="check-mark">✓</span><span><b>The package is clear</b>, including concepts, revisions, and final files.</span></div>
+            <div class="check"><span class="check-mark">✓</span><span><b>The deadline is realistic</b> and allows time for you to prepare materials.</span></div>
+            <div class="check"><span class="check-mark">✓</span><span><b>Communication is responsive</b>, with specific answers to important questions.</span></div>
+            <div class="check"><span class="check-mark">✓</span><span><b>Source files are included</b> if you will need them for future edits.</span></div>
+          </div>
+        </article>
+
+        <article class="check-card warning">
+          <span class="kicker">Avoid these mistakes</span>
+          <h2>Cheap does not always mean good value.</h2>
+          <div class="check-list">
+            <div class="check"><span class="check-mark">!</span><span>Choosing only by the lowest price without reviewing the portfolio.</span></div>
+            <div class="check"><span class="check-mark">!</span><span>Sending a brief that is too brief and expecting the freelancer to guess your taste.</span></div>
+            <div class="check"><span class="check-mark">!</span><span>Making major changes during the project without a new agreement.</span></div>
+            <div class="check"><span class="check-mark">!</span><span>Paying or transacting outside the platform at a freelancer’s request.</span></div>
+            <div class="check"><span class="check-mark">!</span><span>Completing the order before checking every final file.</span></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="faq">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="kicker">Frequently asked questions</span>
+          <h2>Before your first order.</h2>
+        </div>
+        <div class="faq">
+          <details>
+            <summary>Is Fiverr suitable for beginners?</summary>
+            <p>Yes. Start with a small project whose result is easy to judge, such as one poster, thumbnail, or short video edit. Read the package carefully and do not rush to choose the lowest price.</p>
+          </details>
+          <details>
+            <summary>Should I message the freelancer before ordering?</summary>
+            <p>It is not always required, but it is strongly recommended for custom needs. A message helps confirm the deliverables, final files, revisions, and deadline.</p>
+          </details>
+          <details>
+            <summary>How do I write a good brief?</summary>
+            <p>Explain the goal, target audience, content, style or references, dimensions, deadline, and final file formats. A brief does not need to be long, but it should be specific.</p>
+          </details>
+          <details>
+            <summary>Is it safe to pay outside Fiverr?</summary>
+            <p>It is best not to. Keep payments and important communication on the platform so the order history is recorded and support options remain available if something goes wrong.</p>
+          </details>
+          <details>
+            <summary>Is this an official Fiverr page?</summary>
+            <p>No. This is an independent guide by Abdul Ghofar to help beginners understand how to choose a freelancer. Prices, features, and terms may change, so always check the latest information on Fiverr before ordering.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="final">
+          <span class="kicker" style="color:#8ff0c4">Start with a small project</span>
+          <h2>Choose one need, compare candidates, then order with a clear brief.</h2>
+          <p>You do not need to begin with a large project. One successful small result gives you experience evaluating a freelancer before moving on to bigger work.</p>
+          <a class="btn" href="https://www.fiverr.com/" target="_blank" rel="sponsored nofollow noopener">Explore services on Fiverr →</a>
+        </div>
+        <p class="disclosure"><strong>Affiliate disclosure:</strong> this page is prepared to include Fiverr affiliate links. Once an official affiliate link is installed, Abdul Ghofar may earn a commission if you sign up or place an order through that link, at no additional cost to you. Please review the service details, pricing, and Fiverr terms before ordering.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <span>© 2027 Abdul Ghofar · Independent guide, not an official Fiverr page.</span>
+    <span><a href="../blog/cara-order-jasa-di-fiverr.html">Read the full guide</a> · <a href="../">Home</a></span>
+  </footer>
+</body>
+</html>
